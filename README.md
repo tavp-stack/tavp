@@ -1,37 +1,46 @@
-# tavp
+# TAVP
 
-Etalase resmi ekosistem **TAVP Stack**.
+**Tailwind + Alpine + Volt + Phalcon** — the PHP stack that is as fast as
+Phalcon and as pleasant as Laravel.
 
-**TAVP** = **Tailwind + Alpine + Volt + Phalcon** — stack web yang bisa dibilang
-versi "Phalcon" dari TALL. Phalcon gantikan Laravel, Volt gantikan Blade.
-Tetap pakai Tailwind + Alpine yang sama.
+TAVP is a full ecosystem, not just a framework:
 
-Repo ini cuma penjelasan & daftar semua repo TAVP. Isinya bukan kode.
+| Package | What it is | Laravel equivalent |
+|---|---|---|
+| `tavp-core` | Framework foundation (router, ORM, Volt, migrations) | Laravel framework |
+| `tavp-cli` | The `tavp` command line tool | Artisan |
+| `tavpid` | OTP-first authentication | Sanctum / Jetstream |
+| `tavpkit` | Starter kits & bundles | Breeze / Jetstream |
+| `tavphub` | Admin panel | Filament / Nova |
+| `tavpblocks` | 40+ UI components | UI starter kits |
+| `tavphive` | Billing & subscriptions | Spark |
+| `tavp-marketplace` | Module marketplace backend | — |
+| `tavp-cloud` | Managed hosting | Forge / Vapor |
+| `tavp-installer` | Phalcon + panel installer | — |
+| `tavp-web` | This website (tavp.dev) | — |
+| `tavp-docs` | Documentation | — |
 
-## Ekosistem TAVP
+## Why TAVP
 
-| Repo | Fungsi |
-|---|---|
-| `tavp-core` | Scaffold dasar: Tailwind + Alpine + Volt + Phalcon |
-| `tavp-cli` | Command line `tavp` buat generate project & module |
-| `tavp-installer` | Pasang Phalcon otomatis ke server + plugin panel |
-| `tavpid` | Auth (OTP, JWT, OAuth, role) |
-| `tavpkit` | Starter kit lengkap (auth + tim + API + profil) |
-| `tavphub` | Admin panel (CRUD, table/form builder) |
-| `tavpblocks` | 40+ komponen UI |
-| `tavphive` | Billing SaaS (gateway lokal & internasional) |
-| `tavp-docs` | Dokumentasi |
-| `tavp-web` | Situs tavp.dev (landing, docs, marketplace) |
-| `tavp-marketplace` | Backend marketplace module & tema |
-| `tavp-cloud` | Managed hosting (rencana masa depan) |
+Phalcon is a C-extension for PHP, so it is **fast and memory-light** — sub-10ms
+page loads on cheap VPS. TAVP adds a Laravel-style ergonomic layer on top
+(Eloquent-like ORM, Laravel-style migrations, expressive CLI) so you get
+Phalcon's speed with Laravel's developer happiness.
 
-## Filosofi
+## Get started
 
-- Developer experience dulu, performa sebagai bonus.
-- Phalcon = C-extension, jadi kenceng & irit resource (cocok VPS murah).
-- Ramah non-programmer: banyak hal bisa lewat CLI & admin panel, dibantu AI.
-- Open source (MIT), nggak ada fitur yang dikunci di belakang paywall.
+```bash
+composer create-project tavp/core my-app
+cd my-app
+tavp key:generate
+lando start
+```
 
-## Mulai
+## Status
 
-Lihat `tavp-docs` untuk panduan lengkap.
+ZeroVer `0.MINOR.PATCH` (see https://0ver.org). Core is complete and
+unit-tested through 0.5.0. GitHub release lands at `1.0.0`.
+
+## License
+
+MIT
