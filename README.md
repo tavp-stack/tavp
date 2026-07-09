@@ -60,8 +60,7 @@ tavp serve
 
 ## Status
 
-ZeroVer `0.MINOR.PATCH` (see https://0ver.org). Core is complete and
-unit-tested through 0.5.0. GitHub release lands at `1.0.0`.
+**TAVP Stack 1.0.0 (Stable)** — Public API locked. SemVer applies.
 
 ## License
 
