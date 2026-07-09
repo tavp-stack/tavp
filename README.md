@@ -21,11 +21,12 @@ Phalcon's speed with Laravel's developer happiness.
 | [`tavpid`](tavpid) | OTP-first authentication | Sanctum / Jetstream |
 | [`tavpkit`](tavpkit) | Starter kits & bundles | Breeze / Jetstream |
 | [`tavphub`](tavphub) | Admin panel | Filament / Nova |
-| [`tavpblocks`](tavpblocks) | 40+ UI components | UI starter kits |
+| [`tavpblocks`](tavpblocks) | 40+ UI components (Tailwind + Alpine) | UI starter kits |
 | [`tavphive`](tavphive) | Billing & subscriptions | Spark |
 | [`tavp-marketplace`](tavp-marketplace) | Module marketplace backend | — |
-| [`tavp-cloud`](tavp-cloud) | Managed hosting | Forge / Vapor |
-| [`tavp-installer`](tavp-installer) | Phalcon + panel installer | — |
+| [`tavp-installer`](tavp-installer) | Phalcon + hosting panel installer | — |
+| [`tavp-analytics`](tavp-analytics) | Analytics, fraud detection, A/B testing | — |
+| [`tavp/starter`](tavp-starter) | Project template for `tavp new` | — |
 | [`tavp-web`](tavp-web) | This website (tavp.dev) | — |
 | [`tavp-docs`](tavp-docs) | Documentation | — |
 
@@ -45,18 +46,29 @@ tavp serve
 
 ## Requirements
 
-- PHP 8.1+
-- Phalcon 5.x (install with `tavp phalcon:install`)
-- Composer
+- PHP 8.3+
+- Phalcon 5.16+ (install with `tavp phalcon:install`)
+- Composer 2.x
 - Node.js 18+ (for frontend assets)
 
 ## Performance
 
-| Metric | TAVP | Laravel | WordPress |
-|---|---|---|---|
-| Requests/sec | 12,000+ | 800 | 150 |
-| Memory (per worker) | 8MB | 45MB | 128MB |
-| P95 latency | <5ms | <100ms | <500ms |
+Benchmarked on a 2-core VPS with 2GB RAM:
+
+| Metric | TAVP (PHP-FPM) | TAVP (Coil/Swoole) | Laravel | WordPress |
+|---|---|---|---|---|
+| Requests/sec | 5,000+ | 12,000+ | 800 | 150 |
+| Memory (per worker) | <15MB | <8MB | 45MB | 128MB |
+| P95 latency | <5ms | <2ms | <100ms | <500ms |
+
+## Runtimes
+
+TAVP supports 4 runtimes — all share the same application code:
+
+1. **PHP-FPM** — Default, works everywhere, shared hosting compatible
+2. **TAVP Coil (Swoole)** — Highest performance, coroutine-based
+3. **TAVP Relay (RoadRunner)** — Enterprise-grade, Go-based
+4. **TAVP Weave (PHP Fibers)** — Zero dependencies, shared hosting compatible
 
 ## Status
 
