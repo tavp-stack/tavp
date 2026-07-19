@@ -25,6 +25,7 @@ Phalcon's speed with Laravel's developer happiness.
 | [`tavphive`](tavphive) | Billing & subscriptions | Spark |
 | [`tavp-marketplace`](tavp-marketplace) | Module marketplace backend | — |
 | [`tavp-installer`](tavp-installer) | Phalcon + hosting panel installer | — |
+| [`tavp-cms`](tavp-cms) | CMS — headless + traditional, BREAD, taxonomy, revisions | WordPress / Strapi / Statamic |
 | [`tavp-analytics`](tavp-analytics) | Analytics, fraud detection, A/B testing | — |
 | [`tavp/starter`](tavp-starter) | Project template for `tavp new` | — |
 | [`tavp-web`](tavp-web) | This website (tavp.dev) | — |
