@@ -5,6 +5,25 @@ Phalcon and as pleasant as Laravel.
 
 > "As fast as Phalcon, as pleasant as Laravel."
 
+## Status Terkini
+
+_Update: 2026-07-20 — session penutupan._
+
+- **Keamanan**: Audit penuh 21 repo selesai. Gitea PAT & private key `tavp.my.id`
+  yang bocor sudah dihapus dari seluruh history & remote (Gitea + GitHub).
+  **Token Gitea wajib di-rotate** — nilainya pernah ter-expose.
+- **tavp-core v1.1.4** sudah rilis (MailService 6-driver). **tavp-cli v1.0.9**
+  sudah rilis (`cache:clear` fix).
+- **tavpblocks**: 124 komponen (58 DaisyUI + 10 Chart.js + original).
+- **tavp-cms**: 13 controller, wiring modul inti (tavpid/tavphub/tavpblocks/
+  tavpkit/tavphive) dengan zero duplication.
+- **Docs**: docs.tavp.web.id live (tema dark-slate + golden-yellow).
+- **Workflow**: Gitea = primary, GitHub = mirror (clean). Beberapa repo masih
+  punya GitHub sebagai origin — perlu dikonsolidasi.
+- **Blocker**: token Gitea perlu rotate; wiring tavp-cms ↔ semua modul belum 100%.
+- Dokumentasi living: lihat [`PROJECT-SUMMARY.md`](PROJECT-SUMMARY.md),
+  [`NEXT_STEPS.md`](NEXT_STEPS.md), [`SESSION_LOG.md`](SESSION_LOG.md).
+
 ## Why TAVP
 
 Phalcon is a C-extension for PHP, so it is **fast and memory-light** — sub-10ms
